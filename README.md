@@ -59,7 +59,7 @@ It features HD trailers, full movie details, smart recommendations, and a smooth
 
 > You can upload screenshots in your repo’s *assets* folder and link them here.
 
----
+----
 
 ## ⚙️ Installation & Setup
 
