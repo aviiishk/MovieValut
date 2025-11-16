@@ -24,13 +24,13 @@ const MovieCard = ({ movie }) => {
           <div className="rating flex items-center justify-between">
             {/* Left Section: Star + Number */}
             <div className="flex items-center gap-2">
-              <img src="/public/star.svg" className="w-4 h-4" alt="star" />
+              <img src="/star.svg" className="w-4 h-4" alt="star" />
               <p className="text-sm font-medium">
                 {imdbRating ? imdbRating : "N/A"}
               </p>
             </div>
             {/* Right Section: IMDb Logo */}
-            <img className="w-7 h-6 opacity-90" src="/public/imdb.png" alt="imdb" />
+            <img className="w-7 h-6 opacity-90" src="/imdb.png" alt="imdb" />
           </div>
         </div>
       </div>
